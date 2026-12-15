@@ -18,7 +18,7 @@
 
 **A full-stack engineer building software for manufacturing since 2011.**
 
-From MES implementations to semiconductor equipment control, MES for heavy industry, shipbuilding and apparel, factory digital twins, and a global enterprise framework,
+From MES product development to semiconductor equipment control, MES for heavy industry, shipbuilding and apparel, factory digital twins, and a global enterprise framework,
 I have designed and built every layer of manufacturing IT, **from the machines on the production line to the dashboards executives read.**
 
 - **An engineer who knows the shop floor.** Having worked on both equipment control and MES, I understand how raw machine data becomes a business metric.
@@ -74,9 +74,9 @@ I have designed and built every layer of manufacturing IT, **from the machines o
 - Control software for semiconductor manufacturing equipment
 - Real-time, machine-level control and data acquisition gave me **a view of both the equipment and the systems above it**
 
-### MES Projects `2011 – 2015`
-- Started my career on Manufacturing Execution System projects
-- Systematized production results, process and quality management on the shop floor
+### MES Product Solution Development `2011 – 2015`
+- Started my career developing an MES (Manufacturing Execution System) product solution
+- Built the product's production results, process and quality management features
 
 ---
 
