@@ -14,24 +14,24 @@
 
 ---
 
-## 👋 About
+## About
 
 **A full-stack engineer building software for manufacturing since 2011.**
 
 From MES implementations to semiconductor equipment control, MES for heavy industry, shipbuilding and apparel, factory digital twins, and a global enterprise framework,
 I have designed and built every layer of manufacturing IT, **from the machines on the production line to the dashboards executives read.**
 
-- 🏭 **An engineer who knows the shop floor.** Having worked on both equipment control and MES, I understand how raw machine data becomes a business metric.
-- 🔀 **MES across industries.** Semiconductors, heavy industry, shipbuilding, apparel: production systems for industries with completely different processes.
-- 🧱 **An architect who takes products from 0 to 1.** Designed a new product's architecture alone and built both front-end and back-end single-handedly through prototype release.
-- 🌏 **Proven in production.** The framework I built runs live at manufacturing sites in four countries.
-- 🤖 **AI-native development.** Applying AX (AI Transformation) in practice, bringing LLMs and agents into both the development process and business systems.
+- **An engineer who knows the shop floor.** Having worked on both equipment control and MES, I understand how raw machine data becomes a business metric.
+- **MES across industries.** Semiconductors, heavy industry, shipbuilding, apparel: production systems for industries with completely different processes.
+- **An architect who takes products from 0 to 1.** Designed a new product's architecture alone and built both front-end and back-end single-handedly through prototype release.
+- **Proven in production.** The framework I built runs live at manufacturing sites in four countries.
+- **AI-native development.** Applying AX (AI Transformation) in practice, bringing LLMs and agents into both the development process and business systems.
 
 ---
 
-## 🚀 Career
+## Career
 
-### 🧠 Cosmo AX: A Business-System Framework with an AI Working Inside It `2026 – Present`
+### Cosmo AX: A Business-System Framework with an AI Working Inside It `2026 – Present`
 > A **new, independent product designed from scratch** on the experience of building and operating DF. The server was rewritten with no code carried over.<br>
 > [Product site](https://cosmoax.pages.dev/) · [How it was built](https://github.com/rhupy/rhupy/blob/main/cosmo-ax.md) · [ActionGate (open source)](https://github.com/Cosmo-Loop/action-gate)
 
@@ -42,7 +42,7 @@ I have designed and built every layer of manufacturing IT, **from the machines o
 - Shipped as versioned packages with a project generator; every release is **verified automatically from an empty install through sign-in**
 - Status: validated on a system connected to a real manufacturing operation's database; not yet in production at a customer
 
-### 🌐 DF Framework: Multi-tenant Enterprise Framework `2024 – Present`
+### DF Framework: Multi-tenant Enterprise Framework `2024 – Present`
 > Architecture, front-end, back-end, development process and DevOps: **designed and built end to end by one engineer**
 
 - **Runs the WMS of sites in four countries (Korea, Australia, Czech Republic, China) on a single codebase**
@@ -52,10 +52,10 @@ I have designed and built every layer of manufacturing IT, **from the machines o
 - Built-in **logistics and manufacturing features**: high-volume grids, reports, barcode/QR/label printing, mobile screens
 - **Built the entire operation myself**: build and deployment pipelines, server setup, development standards and process
 
-### 🏗️ Going Freelance `2023 –`
+### Going Freelance `2023 –`
 - Became a freelance developer, bringing years of experience to MES implementation projects at large enterprises
 
-### 🏭 MetaFactory: Factory Digital Twin Platform `2022`
+### MetaFactory: Factory Digital Twin Platform `2022`
 > [Metanet Global MetaFactory](https://metanetglobal.com/product-platform/metafactory/): an Intelligent MOM platform built on digital twins and AI
 
 - **Joined at the earliest stage** and **designed the entire architecture alone**
@@ -63,24 +63,24 @@ I have designed and built every layer of manufacturing IT, **from the machines o
 - Designed the digital twin structure linking equipment and process data to a 3D factory model in real time
 - The solution has been **deployed across dozens of production subsidiaries of "S", Korea's largest conglomerate**
 
-### 🚢 MES for Heavy Industry, Shipbuilding & Apparel `2020 –`
+### MES for Heavy Industry, Shipbuilding & Apparel `2020 –`
 > Returned to MES development, bringing equipment control experience with me
 
 - MES development for Korean **heavy industry, shipbuilding and apparel** manufacturers
 - From block- and process-level management of large structures to high-mix, low-volume production: **turning very different production models into systems**
 - MES designs that account for equipment integration and shop-floor data collection, informed by hands-on control experience
 
-### ⚙️ Semiconductor Equipment Control `2015 – 2020`
+### Semiconductor Equipment Control `2015 – 2020`
 - Control software for semiconductor manufacturing equipment
 - Real-time, machine-level control and data acquisition gave me **a view of both the equipment and the systems above it**
 
-### 📊 MES Projects `2011 – 2015`
+### MES Projects `2011 – 2015`
 - Started my career on Manufacturing Execution System projects
 - Systematized production results, process and quality management on the shop floor
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Frontend**<br>
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -138,10 +138,10 @@ I have designed and built every layer of manufacturing IT, **from the machines o
 
 ---
 
-## 🔭 What I'm Working On
+## What I'm Working On
 
-- 🧠 **[Cosmo AX](https://cosmoax.pages.dev/).** Building a business-system framework where human screen operations and AI execution run under the same permission model. The design story is in [How it was built](https://github.com/rhupy/rhupy/blob/main/cosmo-ax.md).
-- 🔓 **[ActionGate](https://github.com/Cosmo-Loop/action-gate).** Maintaining, as open source, the layer inside it that decides what the AI may do.
+- **[Cosmo AX](https://cosmoax.pages.dev/).** Building a business-system framework where human screen operations and AI execution run under the same permission model. The design story is in [How it was built](https://github.com/rhupy/rhupy/blob/main/cosmo-ax.md).
+- **[ActionGate](https://github.com/Cosmo-Loop/action-gate).** Maintaining, as open source, the layer inside it that decides what the AI may do.
 
 ---
 
